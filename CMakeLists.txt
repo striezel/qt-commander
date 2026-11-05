@@ -84,6 +84,7 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
         fileinfowindow.h fileinfowindow.cpp fileinfowindow.ui
         focustrackingtreewidget.h focustrackingtreewidget.cpp
         mountedvolumesdialog.h mountedvolumesdialog.cpp mountedvolumesdialog.ui
+        renamedialog.h renamedialog.cpp renamedialog.ui
         settingsdialog.h settingsdialog.cpp settingsdialog.ui
         util/compare.h util/compare.cpp
         util/comparecasesensitivity.h

@@ -4,6 +4,11 @@ _(Note: This changelog focuses on the major changes between the different
 versions. Therefore, it may not contain all changes. Especially smaller fixes or
 improvements may be omitted.)_
 
+## Next Version (2026-11-??)
+
+* __[improvement]__
+  Add possibility to rename existing files / directories.
+
 ## Version 0.2.4 (2026-10-13)
 
 * __[improvement]__

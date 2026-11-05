@@ -24,6 +24,7 @@
 #include "mountedvolumesdialog.h"
 #include "directorycomparewindow.h"
 #include "settingsdialog.h"
+#include "renamedialog.h"
 
 #include <QFileIconProvider>
 #include <QMessageBox>
@@ -1149,6 +1150,7 @@ void MainWindow::connectMenuActions()
 
     connect(ui->actionCalculateChecksum, &QAction::triggered, this, &MainWindow::actionCalculateChecksumTriggered);
     connect(ui->actionCompareDirectories, &QAction::triggered, this, &MainWindow::actionCompareDirectoriesTriggered);
+    connect(ui->actionRename, &QAction::triggered, this, &MainWindow::actionRenameTriggered);
 
     connect(ui->actionEditSettings, &QAction::triggered, this, &MainWindow::actionEditSettingsTriggered);
     connect(ui->actionSaveSettings, &QAction::triggered, this, &MainWindow::actionSaveSettingsTriggered);
@@ -1235,6 +1237,68 @@ void MainWindow::actionCompareDirectoriesTriggered()
         currentDirectoryLeft.absolutePath(), currentDirectoryRight.absolutePath(),
         settings.getCompareCaseSensitivity(), this);
     window->show();
+}
+
+void MainWindow::actionRenameTriggered()
+{
+    QTreeWidget* treeWidget = latestTreeWidget();
+    const QList<QTreeWidgetItem*> selection = treeWidget->selectedItems();
+    if (selection.isEmpty())
+    {
+        return;
+    }
+    QTreeWidgetItem* item = selection.at(0);
+
+    const QString name = item->text(0);
+
+    // Do not operate on parent directory!
+    if (name == "..")
+    {
+        QMessageBox::critical(
+            this, tr("Error"),
+            tr("Rename operation cannot be performed on \"..\"!"));
+        return;
+    }
+
+    const QString old_name = currentDirectory().absoluteFilePath(name);
+
+    RenameDialog dialog(old_name, this);
+    const int choice = dialog.exec();
+    if (choice != QDialog::Accepted)
+    {
+        return;
+    }
+
+    const QString new_name = dialog.newName();
+    if (new_name.isEmpty() || new_name.contains("../") || new_name.contains("..\\")
+        || new_name.contains("/..") || new_name.contains("\\.."))
+    {
+        QMessageBox::warning(this, tr("Invalid file / directory name"),
+                             tr("The new name must not be empty."));
+        return;
+    }
+
+    const QString full_new_name = currentDirectory().absoluteFilePath(new_name);
+    if (full_new_name == old_name)
+    {
+        // File name did not change. Nothing to do here.
+        return;
+    }
+    // Rename with QFile::rename(). Despite the name QFile it also works for
+    // directories, so it's universal.
+    if (!QFile::rename(old_name, full_new_name))
+    {
+        QMessageBox::critical(
+            this, tr("Error while renaming"),
+            tr("The element '%1' could not be renamed.").arg(name));
+        return;
+    }
+
+    fillTreeWidget(latestTreeWidget(), currentDirectory().absolutePath(), false, new_name);
+    if (DirUtils::isSameDir(currentDirectoryLeft, currentDirectoryRight))
+    {
+        fillTreeWidget(otherTreeWidget(), otherDirectory().absolutePath());
+    }
 }
 
 void MainWindow::actionEditSettingsTriggered()

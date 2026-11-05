@@ -303,6 +303,7 @@
     </property>
     <addaction name="actionCalculateChecksum"/>
     <addaction name="actionCompareDirectories"/>
+    <addaction name="actionRename"/>
    </widget>
    <widget class="QMenu" name="menuLanguage">
     <property name="title">
@@ -575,6 +576,14 @@
    </property>
    <property name="text">
     <string>Dutch</string>
+   </property>
+  </action>
+  <action name="actionRename">
+   <property name="text">
+    <string>Rename</string>
+   </property>
+   <property name="shortcut">
+    <string>F2</string>
    </property>
   </action>
  </widget>
