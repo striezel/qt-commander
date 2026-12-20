@@ -86,6 +86,7 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
         mountedvolumesdialog.h mountedvolumesdialog.cpp mountedvolumesdialog.ui
         renamedialog.h renamedialog.cpp renamedialog.ui
         settingsdialog.h settingsdialog.cpp settingsdialog.ui
+        sizecalculationwindow.h sizecalculationwindow.cpp sizecalculationwindow.ui
         util/compare.h util/compare.cpp
         util/comparecasesensitivity.h
         util/dirutils.h util/dirutils.cpp
@@ -93,6 +94,7 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
         util/filetypedetection.h util/filetypedetection.cpp
         util/objectcount.h util/objectcount.cpp
         util/settings.h util/settings.cpp
+        util/sizecalculation.h util/sizecalculation.cpp
         viewers/hl/highlighterrule.h viewers/hl/highlighterrule.cpp
         viewers/hl/cpphighlighter.h viewers/hl/cpphighlighter.cpp
         viewers/hl/csharphighlighter.h viewers/hl/csharphighlighter.cpp

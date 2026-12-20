@@ -6,6 +6,10 @@ improvements may be omitted.)_
 
 ## Next Version (2026-11-??)
 
+* __[new feature]__
+  There is now a new operation which allows to calculate the size of a directory
+  and all its contents recursively.
+
 * __[improvement]__
   Add possibility to rename existing files / directories.
 

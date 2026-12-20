@@ -96,6 +96,7 @@ private slots:
     void actionCalculateChecksumTriggered();
     void actionCompareDirectoriesTriggered();
     void actionRenameTriggered();
+    void actionCalculateDirectorySizeTriggered();
 
     void actionEditSettingsTriggered();
     void actionSaveSettingsTriggered();

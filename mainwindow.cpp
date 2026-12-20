@@ -25,6 +25,7 @@
 #include "directorycomparewindow.h"
 #include "settingsdialog.h"
 #include "renamedialog.h"
+#include "sizecalculationwindow.h"
 
 #include <QFileIconProvider>
 #include <QMessageBox>
@@ -1151,6 +1152,7 @@ void MainWindow::connectMenuActions()
     connect(ui->actionCalculateChecksum, &QAction::triggered, this, &MainWindow::actionCalculateChecksumTriggered);
     connect(ui->actionCompareDirectories, &QAction::triggered, this, &MainWindow::actionCompareDirectoriesTriggered);
     connect(ui->actionRename, &QAction::triggered, this, &MainWindow::actionRenameTriggered);
+    connect(ui->actionCalculateDirectorySize, &QAction::triggered, this, &MainWindow::actionCalculateDirectorySizeTriggered);
 
     connect(ui->actionEditSettings, &QAction::triggered, this, &MainWindow::actionEditSettingsTriggered);
     connect(ui->actionSaveSettings, &QAction::triggered, this, &MainWindow::actionSaveSettingsTriggered);
@@ -1299,6 +1301,38 @@ void MainWindow::actionRenameTriggered()
     {
         fillTreeWidget(otherTreeWidget(), otherDirectory().absolutePath());
     }
+}
+
+void MainWindow::actionCalculateDirectorySizeTriggered()
+{
+    QTreeWidget* treeWidget = latestTreeWidget();
+    const QList<QTreeWidgetItem*> selection = treeWidget->selectedItems();
+    if (selection.isEmpty())
+    {
+        QMessageBox::information(
+            this, tr("No directory selected"),
+            tr("No directory has been selected. However, a directory must be selected to calculate its size recursively."));
+        return;
+    }
+    QTreeWidgetItem* item = selection.at(0);
+    const QString name = item->text(0);
+
+    const QString selectedDirectory = currentDirectory().absoluteFilePath(name);
+    const QFileInfo info(selectedDirectory);
+
+    QString path;
+    if (info.isDir())
+    {
+        path = selectedDirectory;
+    }
+    else
+    {
+        // fall back to parent directory
+        path = currentDirectory().canonicalPath();
+    }
+
+    SizeCalculationWindow* window = new SizeCalculationWindow(path);
+    window->show();
 }
 
 void MainWindow::actionEditSettingsTriggered()

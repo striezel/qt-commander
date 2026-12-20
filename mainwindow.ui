@@ -304,6 +304,7 @@
     <addaction name="actionCalculateChecksum"/>
     <addaction name="actionCompareDirectories"/>
     <addaction name="actionRename"/>
+    <addaction name="actionCalculateDirectorySize"/>
    </widget>
    <widget class="QMenu" name="menuLanguage">
     <property name="title">
@@ -329,7 +330,7 @@
     <string>Exit</string>
    </property>
    <property name="menuRole">
-    <enum>QAction::QuitRole</enum>
+    <enum>QAction::MenuRole::QuitRole</enum>
    </property>
   </action>
   <action name="actionRefresh">
@@ -478,7 +479,7 @@
     <string>About Qt</string>
    </property>
    <property name="menuRole">
-    <enum>QAction::AboutQtRole</enum>
+    <enum>QAction::MenuRole::AboutQtRole</enum>
    </property>
   </action>
   <action name="actionAboutQtCommander">
@@ -489,7 +490,7 @@
     <string>About Qt Commander ...</string>
    </property>
    <property name="menuRole">
-    <enum>QAction::AboutRole</enum>
+    <enum>QAction::MenuRole::AboutRole</enum>
    </property>
   </action>
   <action name="actionUseProvidedIcons">
@@ -551,7 +552,7 @@
     <string>Edit settings ...</string>
    </property>
    <property name="menuRole">
-    <enum>QAction::PreferencesRole</enum>
+    <enum>QAction::MenuRole::PreferencesRole</enum>
    </property>
   </action>
   <action name="actionLanguageGerman">
@@ -584,6 +585,11 @@
    </property>
    <property name="shortcut">
     <string>F2</string>
+   </property>
+  </action>
+  <action name="actionCalculateDirectorySize">
+   <property name="text">
+    <string>Calculate directory size</string>
    </property>
   </action>
  </widget>
