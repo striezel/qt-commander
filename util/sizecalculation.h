@@ -58,6 +58,7 @@ signals:
 
 private:
     bool cancellationRequested = false;
+    unsigned int progressLimit;
 };
 
 #endif // SIZECALCULATION_H

@@ -56,12 +56,14 @@ quint64 GetSymLinkSize(const QFileInfo& info)
 
 SizeCalculation::SizeCalculation()
     : cancellationRequested(false)
+    , progressLimit(10)
 {
 }
 
 void SizeCalculation::calculate(const QString &path)
 {
     Info result;
+    unsigned int progress = 0;
     QDirIterator iterator(path, QDir::AllEntries | QDir::NoDotAndDotDot,
                           QDirIterator::Subdirectories);
     while (iterator.hasNext())
@@ -95,7 +97,12 @@ void SizeCalculation::calculate(const QString &path)
         }
 
         // Maybe this should only be emitted every tenth or 100th iteration.
-        emit calculationInProgress(result);
+        ++progress;
+        if (progress >= progressLimit)
+        {
+            progress = 0;
+            emit calculationInProgress(result);
+        }
     }
 
     emit calculationFinished(result);
