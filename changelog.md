@@ -10,6 +10,10 @@ improvements may be omitted.)_
   There is now a new operation which allows to calculate the size of a directory
   and all its contents recursively.
 
+* __[new feature]__
+  The text viewer can now provide basic syntax highlighting for the JSON data
+  interchange format language.
+
 * __[improvement]__
   Add possibility to rename existing files / directories.
 

@@ -1135,197 +1135,197 @@
         <translation>F10</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="240"/>
+        <location filename="../mainwindow.ui" line="248"/>
         <source>File</source>
         <translation>Bestand</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="248"/>
+        <location filename="../mainwindow.ui" line="256"/>
         <source>View</source>
         <translation>Weergave</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="274"/>
+        <location filename="../mainwindow.ui" line="282"/>
         <source>Settings</source>
         <translation>Instellingen</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="284"/>
+        <location filename="../mainwindow.ui" line="292"/>
         <source>Info</source>
         <translation>Info</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="294"/>
+        <location filename="../mainwindow.ui" line="302"/>
         <source>Operations</source>
         <translation>Operaties</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="303"/>
+        <location filename="../mainwindow.ui" line="311"/>
         <source>Language</source>
         <translation>Taal</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="322"/>
+        <location filename="../mainwindow.ui" line="330"/>
         <source>Exit</source>
         <translation>Afsluiten</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="333"/>
+        <location filename="../mainwindow.ui" line="341"/>
         <source>Refresh view</source>
         <translation>Opnieuw inlezen</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="336"/>
+        <location filename="../mainwindow.ui" line="344"/>
         <source>Ctrl+R</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="347"/>
+        <location filename="../mainwindow.ui" line="355"/>
         <source>Show hidden files and directories</source>
         <translation>Verborgen bestanden en mappen weergeven</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="358"/>
+        <location filename="../mainwindow.ui" line="366"/>
         <source>Show system files and directories</source>
         <translation>Systeembestanden en -mappen weergeven</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="366"/>
+        <location filename="../mainwindow.ui" line="374"/>
         <source>Hide files (shows directories only)</source>
         <translation>Bestanden verbergen (toont alleen mappen)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="377"/>
+        <location filename="../mainwindow.ui" line="385"/>
         <source>Sort by name</source>
         <translation>Op naam sorteren</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="385"/>
+        <location filename="../mainwindow.ui" line="393"/>
         <source>Sort by modification date</source>
         <translation>Sorteren op wijzigingsdatum</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="393"/>
+        <location filename="../mainwindow.ui" line="401"/>
         <source>Sort by size</source>
         <translation>Op grootte sorteren</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="401"/>
+        <location filename="../mainwindow.ui" line="409"/>
         <source>Sort by type (file extension)</source>
         <translation>Sorteren op type (bestandsextensie)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="409"/>
+        <location filename="../mainwindow.ui" line="417"/>
         <source>Reverse sort</source>
         <translation>Sorteervolgorde omkeren</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="420"/>
+        <location filename="../mainwindow.ui" line="428"/>
         <source>Directories first, then files</source>
         <translation>Eerst mappen, dan bestanden</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="428"/>
+        <location filename="../mainwindow.ui" line="436"/>
         <source>Files first, then directories</source>
         <translation>Eerst bestanden, daarna mappen</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="439"/>
+        <location filename="../mainwindow.ui" line="447"/>
         <source>Ignore upper/lower case</source>
         <translation>Hoofdletters en kleine letters negeren</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="447"/>
+        <location filename="../mainwindow.ui" line="455"/>
         <source>Save settings</source>
         <translation>Instellingen opslaan</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="455"/>
+        <location filename="../mainwindow.ui" line="463"/>
         <source>Load settings</source>
         <translation>Instellingen laden</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="463"/>
+        <location filename="../mainwindow.ui" line="471"/>
         <source>Restore default settings</source>
         <translation>Terugzetten naar standaardinstellingen</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="471"/>
+        <location filename="../mainwindow.ui" line="479"/>
         <source>About Qt</source>
         <translation>Over Qt</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="482"/>
+        <location filename="../mainwindow.ui" line="490"/>
         <source>About Qt Commander ...</source>
         <translation>Over Qt Commander ...</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="496"/>
+        <location filename="../mainwindow.ui" line="504"/>
         <source>Use system-provided file icons</source>
         <translation>Bestandsiconen gebruiken die door het systeem worden aangeboden</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="504"/>
+        <location filename="../mainwindow.ui" line="512"/>
         <source>Show file properties</source>
         <translation>Bestandseigenschappen weergeven</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="507"/>
+        <location filename="../mainwindow.ui" line="515"/>
         <source>Ctrl+I</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="515"/>
+        <location filename="../mainwindow.ui" line="523"/>
         <source>Show mount points</source>
         <translation>Mountpoint&apos;s / schijven weergeven</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="526"/>
+        <location filename="../mainwindow.ui" line="534"/>
         <source>Display formatted size</source>
         <translation>Geformatteerde grootte weergeven</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="531"/>
+        <location filename="../mainwindow.ui" line="539"/>
         <source>Calculate checksum ...</source>
         <translation>Controlesom berekenen ...</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="536"/>
+        <location filename="../mainwindow.ui" line="544"/>
         <source>Compare directories</source>
         <translation>Mappen vergelijken</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="544"/>
+        <location filename="../mainwindow.ui" line="552"/>
         <source>Edit settings ...</source>
         <translation>Instellingen bewerken ...</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="555"/>
+        <location filename="../mainwindow.ui" line="563"/>
         <source>German</source>
         <translation>Duits</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="563"/>
+        <location filename="../mainwindow.ui" line="571"/>
         <source>English</source>
         <translation>Engels</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="571"/>
+        <location filename="../mainwindow.ui" line="579"/>
         <source>Dutch</source>
         <translation>Nederlands</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="576"/>
+        <location filename="../mainwindow.ui" line="584"/>
         <source>Rename</source>
         <translation>Hernoemen</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="579"/>
+        <location filename="../mainwindow.ui" line="587"/>
         <source>F2</source>
         <translation>F2</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="584"/>
+        <location filename="../mainwindow.ui" line="592"/>
         <source>Calculate directory size</source>
         <translation>Grootte van de map berekenen</translation>
     </message>
@@ -2188,17 +2188,17 @@
 <context>
     <name>SizeCalculationWindow</name>
     <message>
-        <location filename="../sizecalculationwindow.ui" line="14"/>
+        <location filename="../sizecalculationwindow.ui" line="20"/>
         <source>Directory size</source>
         <translation>Grootte van de map</translation>
     </message>
     <message>
-        <location filename="../sizecalculationwindow.ui" line="33"/>
+        <location filename="../sizecalculationwindow.ui" line="35"/>
         <source>Location:</source>
         <translation>Locatie:</translation>
     </message>
     <message>
-        <location filename="../sizecalculationwindow.ui" line="52"/>
+        <location filename="../sizecalculationwindow.ui" line="54"/>
         <source>/some/path</source>
         <translation>/some/path</translation>
     </message>
@@ -2213,22 +2213,22 @@
         <translation>0.00 MiB (0 bytes)</translation>
     </message>
     <message>
-        <location filename="../sizecalculationwindow.ui" line="115"/>
+        <location filename="../sizecalculationwindow.ui" line="113"/>
         <source>Contents:</source>
         <translation>Inhoud:</translation>
     </message>
     <message>
-        <location filename="../sizecalculationwindow.ui" line="134"/>
+        <location filename="../sizecalculationwindow.ui" line="132"/>
         <source>x objects (y files, z directories)</source>
         <translation>x objecten (y bestanden, z mappen)</translation>
     </message>
     <message>
-        <location filename="../sizecalculationwindow.ui" line="147"/>
+        <location filename="../sizecalculationwindow.ui" line="143"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../sizecalculationwindow.ui" line="160"/>
+        <location filename="../sizecalculationwindow.ui" line="150"/>
         <source>Cancel</source>
         <translation>Annuleren</translation>
     </message>
@@ -2282,97 +2282,102 @@
         <translation>Taal</translation>
     </message>
     <message>
-        <location filename="../viewers/textviewwindow.ui" line="90"/>
+        <location filename="../viewers/textviewwindow.ui" line="91"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
     <message>
-        <location filename="../viewers/textviewwindow.ui" line="93"/>
+        <location filename="../viewers/textviewwindow.ui" line="94"/>
         <source>F3</source>
         <translation>F3</translation>
     </message>
     <message>
-        <location filename="../viewers/textviewwindow.ui" line="101"/>
+        <location filename="../viewers/textviewwindow.ui" line="102"/>
         <source>Print ...</source>
         <translation>Afdrukken ...</translation>
     </message>
     <message>
-        <location filename="../viewers/textviewwindow.ui" line="104"/>
+        <location filename="../viewers/textviewwindow.ui" line="105"/>
         <source>Ctrl+P</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../viewers/textviewwindow.ui" line="112"/>
+        <location filename="../viewers/textviewwindow.ui" line="113"/>
         <source>Change font ...</source>
         <translation>Lettertype wijzigen ...</translation>
     </message>
     <message>
-        <location filename="../viewers/textviewwindow.ui" line="120"/>
+        <location filename="../viewers/textviewwindow.ui" line="121"/>
         <source>C++</source>
         <translation>C++</translation>
     </message>
     <message>
-        <location filename="../viewers/textviewwindow.ui" line="131"/>
+        <location filename="../viewers/textviewwindow.ui" line="132"/>
         <source>None</source>
         <translation>Geen</translation>
     </message>
     <message>
-        <location filename="../viewers/textviewwindow.ui" line="139"/>
+        <location filename="../viewers/textviewwindow.ui" line="140"/>
         <source>Ayu Dark</source>
         <translation>Ayu Dark</translation>
     </message>
     <message>
-        <location filename="../viewers/textviewwindow.ui" line="150"/>
+        <location filename="../viewers/textviewwindow.ui" line="151"/>
         <source>Ayu Light</source>
         <translation>Ayu Light</translation>
     </message>
     <message>
-        <location filename="../viewers/textviewwindow.ui" line="158"/>
+        <location filename="../viewers/textviewwindow.ui" line="159"/>
         <source>Shell</source>
         <translation>Shell</translation>
     </message>
     <message>
-        <location filename="../viewers/textviewwindow.ui" line="166"/>
+        <location filename="../viewers/textviewwindow.ui" line="167"/>
         <source>C#</source>
         <translation>C#</translation>
     </message>
     <message>
-        <location filename="../viewers/textviewwindow.ui" line="174"/>
+        <location filename="../viewers/textviewwindow.ui" line="175"/>
         <source>Select automatically</source>
         <translation>Automatisch selecteren</translation>
     </message>
     <message>
-        <location filename="../viewers/textviewwindow.ui" line="182"/>
+        <location filename="../viewers/textviewwindow.ui" line="183"/>
         <source>Rust</source>
         <translation>Rust</translation>
     </message>
     <message>
-        <location filename="../viewers/textviewwindow.ui" line="190"/>
+        <location filename="../viewers/textviewwindow.ui" line="191"/>
         <source>Python</source>
         <translation>Python</translation>
     </message>
     <message>
-        <location filename="../viewers/textviewwindow.ui" line="198"/>
+        <location filename="../viewers/textviewwindow.ui" line="199"/>
         <source>Java</source>
         <translation>Java</translation>
     </message>
     <message>
-        <location filename="../viewers/textviewwindow.ui" line="206"/>
+        <location filename="../viewers/textviewwindow.ui" line="207"/>
         <source>SQL</source>
         <translation>SQL</translation>
     </message>
     <message>
-        <location filename="../viewers/textviewwindow.ui" line="214"/>
+        <location filename="../viewers/textviewwindow.ui" line="215"/>
         <source>Pascal</source>
         <translation>Pascal</translation>
     </message>
     <message>
-        <location filename="../viewers/textviewwindow.ui" line="222"/>
+        <location filename="../viewers/textviewwindow.ui" line="223"/>
         <source>Lua</source>
         <translation>Lua</translation>
     </message>
     <message>
-        <location filename="../viewers/textviewwindow.cpp" line="133"/>
+        <location filename="../viewers/textviewwindow.ui" line="231"/>
+        <source>JSON</source>
+        <translation>JSON</translation>
+    </message>
+    <message>
+        <location filename="../viewers/textviewwindow.cpp" line="135"/>
         <source>Text viewer - </source>
         <translation>Tekstviewer - </translation>
     </message>

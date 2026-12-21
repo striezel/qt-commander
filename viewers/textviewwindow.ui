@@ -67,6 +67,7 @@
      <addaction name="actionLanguageCpp"/>
      <addaction name="actionLanguageCSharp"/>
      <addaction name="actionLanguageJava"/>
+     <addaction name="actionLanguageJSON"/>
      <addaction name="actionLanguageLua"/>
      <addaction name="actionLanguagePascal"/>
      <addaction name="actionLanguagePython"/>
@@ -220,6 +221,14 @@
    </property>
    <property name="text">
     <string>Lua</string>
+   </property>
+  </action>
+  <action name="actionLanguageJSON">
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+   <property name="text">
+    <string>JSON</string>
    </property>
   </action>
  </widget>

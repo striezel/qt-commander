@@ -116,6 +116,7 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
         viewers/textviewwindow.h viewers/textviewwindow.cpp viewers/textviewwindow.ui
         viewers/videoplayerwindow.h viewers/videoplayerwindow.cpp viewers/videoplayerwindow.ui
         ${app_icon_resource}
+        viewers/hl/jsonhighlighter.h viewers/hl/jsonhighlighter.cpp
     )
 # Define target properties for Android with Qt 6 as:
 #    set_property(TARGET qt-commander APPEND PROPERTY QT_ANDROID_PACKAGE_SOURCE_DIR

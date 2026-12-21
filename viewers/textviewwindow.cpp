@@ -32,6 +32,7 @@
 #include "hl/cpphighlighter.h"
 #include "hl/csharphighlighter.h"
 #include "hl/javahighlighter.h"
+#include "hl/jsonhighlighter.h"
 #include "hl/luahighlighter.h"
 #include "hl/pascalhighlighter.h"
 #include "hl/pythonhighlighter.h"
@@ -60,6 +61,7 @@ TextViewWindow::TextViewWindow(QWidget *parent)
     connect(ui->actionLanguageCpp, &QAction::triggered, this, &TextViewWindow::actionLanguageChangeTriggered);
     connect(ui->actionLanguageCSharp, &QAction::triggered, this, &TextViewWindow::actionLanguageChangeTriggered);
     connect(ui->actionLanguageJava, &QAction::triggered, this, &TextViewWindow::actionLanguageChangeTriggered);
+    connect(ui->actionLanguageJSON, &QAction::triggered, this, &TextViewWindow::actionLanguageChangeTriggered);
     connect(ui->actionLanguageLua, &QAction::triggered, this, &TextViewWindow::actionLanguageChangeTriggered);
     connect(ui->actionLanguagePascal, &QAction::triggered, this, &TextViewWindow::actionLanguageChangeTriggered);
     connect(ui->actionLanguagePython, &QAction::triggered, this, &TextViewWindow::actionLanguageChangeTriggered);
@@ -290,6 +292,10 @@ QSyntaxHighlighter *TextViewWindow::getSelectedHighlighter(const Theme &theme) c
     {
         return new JavaHighlighter(theme, ui->plainTextEdit->document());
     }
+    else if (ui->actionLanguageJSON->isChecked())
+    {
+        return new JsonHighlighter(theme, ui->plainTextEdit->document());
+    }
     else if (ui->actionLanguageLua->isChecked())
     {
         return new LuaHighlighter(theme, ui->plainTextEdit->document());
@@ -335,6 +341,10 @@ void TextViewWindow::autoSelectHighlighting()
     else if (suffix == "java")
     {
         ui->actionLanguageJava->setChecked(true);
+    }
+    else if (suffix == "json")
+    {
+        ui->actionLanguageJSON->setChecked(true);
     }
     else if (suffix == "lua")
     {
@@ -386,6 +396,7 @@ void TextViewWindow::createActionGroups()
     actionGroupLanguages->addAction(ui->actionLanguageCpp);
     actionGroupLanguages->addAction(ui->actionLanguageCSharp);
     actionGroupLanguages->addAction(ui->actionLanguageJava);
+    actionGroupLanguages->addAction(ui->actionLanguageJSON);
     actionGroupLanguages->addAction(ui->actionLanguageLua);
     actionGroupLanguages->addAction(ui->actionLanguagePascal);
     actionGroupLanguages->addAction(ui->actionLanguagePython);
