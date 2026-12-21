@@ -99,6 +99,7 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
         viewers/hl/cpphighlighter.h viewers/hl/cpphighlighter.cpp
         viewers/hl/csharphighlighter.h viewers/hl/csharphighlighter.cpp
         viewers/hl/javahighlighter.h viewers/hl/javahighlighter.cpp
+        viewers/hl/jsonhighlighter.h viewers/hl/jsonhighlighter.cpp
         viewers/hl/luahighlighter.h viewers/hl/luahighlighter.cpp
         viewers/hl/pascalhighlighter.h viewers/hl/pascalhighlighter.cpp
         viewers/hl/pythonhighlighter.h viewers/hl/pythonhighlighter.cpp
@@ -116,7 +117,6 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
         viewers/textviewwindow.h viewers/textviewwindow.cpp viewers/textviewwindow.ui
         viewers/videoplayerwindow.h viewers/videoplayerwindow.cpp viewers/videoplayerwindow.ui
         ${app_icon_resource}
-        viewers/hl/jsonhighlighter.h viewers/hl/jsonhighlighter.cpp
     )
 # Define target properties for Android with Qt 6 as:
 #    set_property(TARGET qt-commander APPEND PROPERTY QT_ANDROID_PACKAGE_SOURCE_DIR
