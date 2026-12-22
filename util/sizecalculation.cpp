@@ -87,14 +87,14 @@ void SizeCalculation::calculate(const QString &path)
         else
         {
             ++result.count.numFiles;
-            if (info.isSymbolicLink())
-            {
-                result.totalSize += GetSymLinkSize(info);
-            }
-            else
-            {
-                result.totalSize += info.size();
-            }
+        }
+        if (info.isSymbolicLink())
+        {
+            result.totalSize += GetSymLinkSize(info);
+        }
+        else
+        {
+            result.totalSize += info.size();
         }
 
         // Maybe this should only be emitted every tenth or 100th iteration.
