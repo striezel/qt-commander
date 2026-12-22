@@ -44,13 +44,13 @@ quint64 GetSymLinkSize(const QFileInfo& info)
     // On Linux, we can use lstat() to get the size of the symbolic link.
     struct stat buffer;
     const int ret = lstat(path.c_str(), &buffer);
-    if ((ret == 0) && (buffer.st_size >= 0))
+    if ((ret != 0) || (buffer.st_size < 0))
     {
-        return buffer.st_size;
+        // lstat() failed or size is implausible, return zero as size.
+        return 0;
     }
 
-    // lstat() failed or size is implausible, return zero as size.
-    return 0;
+    return buffer.st_size;
 #endif
 }
 
