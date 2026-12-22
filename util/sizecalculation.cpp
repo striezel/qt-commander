@@ -64,7 +64,8 @@ void SizeCalculation::calculate(const QString &path)
 {
     Info result;
     unsigned int progress = 0;
-    QDirIterator iterator(path, QDir::AllEntries | QDir::NoDotAndDotDot,
+    QDirIterator iterator(path, QDir::Filter::AllEntries | QDir::Filter::NoDotAndDotDot
+                                    | QDir::Filter::Hidden | QDir::Filter::System,
                           QDirIterator::Subdirectories);
     while (iterator.hasNext())
     {
