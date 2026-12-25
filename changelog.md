@@ -4,7 +4,7 @@ _(Note: This changelog focuses on the major changes between the different
 versions. Therefore, it may not contain all changes. Especially smaller fixes or
 improvements may be omitted.)_
 
-## Next Version (2026-11-??)
+## Version 0.2.5 (2026-12-25)
 
 * __[new feature]__
   There is now a new operation which allows to calculate the size of a directory

@@ -1,3 +1,15 @@
+qt-commander (0.2.5-1) UNRELEASED; urgency=medium
+
+  * There is now a new operation which allows to calculate the size of a
+    directory and all its contents recursively.
+
+  * The text viewer can now provide basic syntax highlighting for the JSON data
+    interchange format language.
+
+  * Add possibility to rename existing files / directories.
+
+ -- Dirk Stolle <striezel-dev@web.de>  Fri, 25 Dec 2026 21:12:24 +0200
+
 qt-commander (0.2.4-1) UNRELEASED; urgency=medium
 
   * File and directory counts will now update properly when a file or directory
